@@ -1,0 +1,44 @@
+[
+  {
+    "id": "C-01",
+    "route": "Creek loop",
+    "surface": "gravel",
+    "length_m": 125.5,
+    "inspected_m": 125.5
+  },
+  {
+    "id": "C-02",
+    "route": "Creek loop",
+    "surface": "gravel",
+    "length_m": 89.25,
+    "inspected_m": 25.75
+  },
+  {
+    "id": "C-03",
+    "route": "Creek loop",
+    "surface": "boardwalk",
+    "length_m": 43,
+    "inspected_m": null
+  },
+  {
+    "id": "N-01",
+    "route": "North loop",
+    "surface": "packed earth",
+    "length_m": 140,
+    "inspected_m": 100
+  },
+  {
+    "id": "N-02",
+    "route": "North loop",
+    "surface": "Gravel",
+    "length_m": 62.4,
+    "inspected_m": null
+  },
+  {
+    "id": "N-03",
+    "route": "North loop",
+    "surface": "boardwalk",
+    "length_m": 20,
+    "inspected_m": 0
+  }
+]
